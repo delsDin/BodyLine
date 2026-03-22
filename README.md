@@ -230,7 +230,7 @@ open index.html
 ## Auteur
 
 **Dels Dinla Marcel** — Licence 1 Informatique · IFRI, Bénin
-Certifications : Python & Data Science (OpenClassrooms)
+Certifications : Python & Data Science (OpenClassrooms), Regression Linéaire (Machine Learning | IBM - Coursera)
 
 Projets connexes : [Delsat](https://github.com/delsDin/DelsAt) · [Delsio](https://github.com/delsDin/Delsio) · [SalaryMapper](https://github.com/delsDin/SalaryMapper)
 
